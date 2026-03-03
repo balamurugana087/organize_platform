@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useEffect, useState } from 'react';
 import { Card, Table, Button, Modal } from '../../components/UI';
 import { Users, Calendar, CheckCircle, Clock, Eye } from 'lucide-react';
@@ -40,6 +41,25 @@ export default function AdminDashboard() {
     setSelectedEvent(event);
     setIsModalOpen(true);
   };
+=======
+import { Card, Table, Button } from '../../components/UI';
+import { Users, Calendar, CheckCircle, Clock } from 'lucide-react';
+import { cn } from '../../utils/cn';
+
+export default function AdminDashboard() {
+  const stats = [
+    { label: 'Total Students', value: '2,450', icon: Users, color: 'text-blue-600', bg: 'bg-blue-50' },
+    { label: 'Pending Approvals', value: '12', icon: Clock, color: 'text-amber-600', bg: 'bg-amber-50' },
+    { label: 'Upcoming Events', value: '8', icon: Calendar, color: 'text-emerald-600', bg: 'bg-emerald-50' },
+    { label: 'Active Clubs', value: '24', icon: CheckCircle, color: 'text-purple-600', bg: 'bg-purple-50' },
+  ];
+
+  const pendingEvents = [
+    { id: 1, title: 'Tech Symposium 2024', club: 'Coding Club', date: '2024-04-15', status: 'Pending' },
+    { id: 2, title: 'Annual Sports Meet', club: 'Sports Council', date: '2024-05-10', status: 'Pending' },
+    { id: 3, title: 'Cultural Night', club: 'Arts Society', date: '2024-04-20', status: 'Pending' },
+  ];
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
 
   return (
     <div className="space-y-8">
@@ -48,6 +68,7 @@ export default function AdminDashboard() {
           <h1 className="text-2xl font-bold text-stone-900">Admin Overview</h1>
           <p className="text-stone-500">Welcome back, here's what's happening today.</p>
         </div>
+<<<<<<< HEAD
         <div className="flex gap-3">
           <Button variant="outline" className="gap-2" onClick={() => window.location.href = '/calendar'}>
             <Calendar size={18} />
@@ -55,6 +76,9 @@ export default function AdminDashboard() {
           </Button>
           <Button>Generate Report</Button>
         </div>
+=======
+        <Button>Generate Report</Button>
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -85,6 +109,7 @@ export default function AdminDashboard() {
                 <td className="px-6 py-4 text-sm font-medium text-stone-900">{event.title}</td>
                 <td className="px-6 py-4 text-sm text-stone-500">{event.club}</td>
                 <td className="px-6 py-4 text-sm text-stone-500">{event.date}</td>
+<<<<<<< HEAD
                 <td className="px-6 py-4 text-sm">
                   <Button
                     variant="outline"
@@ -94,6 +119,11 @@ export default function AdminDashboard() {
                   >
                     View
                   </Button>
+=======
+                <td className="px-6 py-4 text-sm space-x-2">
+                  <Button variant="primary" size="sm" className="bg-emerald-500 hover:bg-emerald-600">Approve</Button>
+                  <Button variant="outline" size="sm" className="text-red-600 hover:bg-red-50">Reject</Button>
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
                 </td>
               </tr>
             ))}
@@ -122,6 +152,7 @@ export default function AdminDashboard() {
           </div>
         </Card>
       </div>
+<<<<<<< HEAD
 
       {/* Event Details Modal */}
       <Modal
@@ -173,6 +204,8 @@ export default function AdminDashboard() {
           </div>
         )}
       </Modal>
+=======
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
     </div>
   );
 }

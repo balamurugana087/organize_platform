@@ -17,11 +17,18 @@ interface SeatingGridProps {
 
 export function SeatingGrid({ rows, cols, allocations, highlightStudentId }: SeatingGridProps) {
   const getDeptColor = (dept: string) => {
+<<<<<<< HEAD
     switch (dept.toUpperCase()) {
       case 'CSE': case 'CS': return 'bg-stone-900';
       case 'ECE': case 'EC': return 'bg-emerald-600';
       case 'MECH': case 'ME': return 'bg-amber-500';
       case 'CIVIL': return 'bg-blue-500';
+=======
+    switch (dept) {
+      case 'CS': return 'bg-blue-500';
+      case 'EC': return 'bg-amber-500';
+      case 'ME': return 'bg-emerald-500';
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
       default: return 'bg-stone-400';
     }
   };

@@ -19,7 +19,10 @@
     "date-fns": "^4.1.0",
     "dotenv": "^17.2.3",
     "express": "^4.21.2",
+<<<<<<< HEAD
     "firebase": "^12.10.0",
+=======
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
     "lucide-react": "^0.546.0",
     "motion": "^12.23.24",
     "react": "^19.0.0",

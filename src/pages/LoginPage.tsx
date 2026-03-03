@@ -1,13 +1,22 @@
+<<<<<<< HEAD
 import React, { useState } from 'react';
+=======
+import { useState } from 'react';
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Role } from '../constants/roles';
 import { Button, Card } from '../components/UI';
+<<<<<<< HEAD
 import { GraduationCap, ShieldCheck, User, Users, ArrowLeft, Info } from 'lucide-react';
+=======
+import { GraduationCap, ShieldCheck, User, Users } from 'lucide-react';
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
 
 export default function LoginPage() {
   const { login } = useAuth();
   const navigate = useNavigate();
+<<<<<<< HEAD
   const [step, setStep] = useState(1);
   const [selectedRole, setSelectedRole] = useState<Role | null>(null);
   const [email, setEmail] = useState('');
@@ -53,6 +62,19 @@ export default function LoginPage() {
     );
   }
 
+=======
+  const [email, setEmail] = useState('');
+
+  const handleLogin = (role: Role) => {
+    if (!email) {
+      alert('Please enter an email');
+      return;
+    }
+    login(email, role);
+    navigate('/');
+  };
+
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
   return (
     <div className="min-h-screen bg-stone-50 flex flex-col items-center justify-center p-6">
       <div className="w-full max-w-md space-y-8">
@@ -64,6 +86,7 @@ export default function LoginPage() {
           <p className="text-stone-500">Academic Logistics Management System</p>
         </div>
 
+<<<<<<< HEAD
         {step === 1 ? (
           <div className="space-y-4">
             <p className="text-xs font-semibold text-stone-400 uppercase tracking-widest text-center">Select Your Role</p>
@@ -251,6 +274,58 @@ export default function LoginPage() {
             )}
           </Card>
         )}
+=======
+        <Card className="p-8 space-y-6">
+          <div className="space-y-2">
+            <label className="text-sm font-medium text-stone-700">Email Address</label>
+            <input
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="name@university.edu"
+              className="w-full px-4 py-3 rounded-xl border border-stone-200 focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition-all"
+            />
+          </div>
+
+          <div className="space-y-4">
+            <p className="text-xs font-semibold text-stone-400 uppercase tracking-widest text-center">Select Role to Login</p>
+            <div className="grid grid-cols-2 gap-3">
+              <Button 
+                variant="outline" 
+                onClick={() => handleLogin(Role.ADMIN)}
+                className="flex flex-col gap-2 h-auto py-4"
+              >
+                <ShieldCheck size={20} className="text-emerald-600" />
+                <span>Admin</span>
+              </Button>
+              <Button 
+                variant="outline" 
+                onClick={() => handleLogin(Role.SEATING_MANAGER)}
+                className="flex flex-col gap-2 h-auto py-4"
+              >
+                <Users size={20} className="text-blue-600" />
+                <span>Manager</span>
+              </Button>
+              <Button 
+                variant="outline" 
+                onClick={() => handleLogin(Role.STUDENT)}
+                className="flex flex-col gap-2 h-auto py-4"
+              >
+                <User size={20} className="text-amber-600" />
+                <span>Student</span>
+              </Button>
+              <Button 
+                variant="outline" 
+                onClick={() => handleLogin(Role.CLUB_COORDINATOR)}
+                className="flex flex-col gap-2 h-auto py-4"
+              >
+                <Users size={20} className="text-purple-600" />
+                <span>Club Coord</span>
+              </Button>
+            </div>
+          </div>
+        </Card>
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
 
         <p className="text-center text-sm text-stone-400">
           &copy; 2024 AcadLogix Systems. All rights reserved.
@@ -259,6 +334,7 @@ export default function LoginPage() {
     </div>
   );
 }
+<<<<<<< HEAD
 
 function RoleCard({ icon, title, onClick, color }: { icon: React.ReactNode, title: string, onClick: () => void, color: string }) {
   return (
@@ -273,3 +349,5 @@ function RoleCard({ icon, title, onClick, color }: { icon: React.ReactNode, titl
     </button>
   );
 }
+=======
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef

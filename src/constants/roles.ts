@@ -3,7 +3,10 @@ export enum Role {
   SEATING_MANAGER = 'SEATING_MANAGER',
   STUDENT = 'STUDENT',
   CLUB_COORDINATOR = 'CLUB_COORDINATOR',
+<<<<<<< HEAD
   FACULTY = 'FACULTY',
+=======
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
 }
 
 export interface User {
@@ -19,5 +22,8 @@ export const ROLES = {
   [Role.SEATING_MANAGER]: 'Seating Manager',
   [Role.STUDENT]: 'Student',
   [Role.CLUB_COORDINATOR]: 'Club Coordinator',
+<<<<<<< HEAD
   [Role.FACULTY]: 'Faculty',
+=======
+>>>>>>> dbfb425b6992bedd9fd3a23cc0b7d3164c3105ef
 };
